@@ -1,0 +1,40 @@
+# 1. API Framework
+fastapi
+uvicorn[standard]
+
+# 2. Validation and Configuration
+pydantic
+pydantic-settings
+python-dotenv
+
+# 3. Database
+sqlalchemy    # Database ORM
+alembic       # Database migrations
+pymysql       #  mysql driver
+
+# 4. Authentication and Security
+pwdlib[argon2]        #pwd hashing
+PyJWT                   #JWT authentication
+python-multipart        #Form and file uploads
+
+# Background Processing ---> asynchronous background jobs
+redis
+arq
+
+# 6. Data Processing and Machine Learning
+numpy
+pandas
+scikit-learn
+
+# 7. AI Agents and LLM Integration
+langgraph
+langchain
+langchain-groq
+langchain-mcp-adapters
+
+# 8. MCP
+mcp
+
+# 9. Testing
+pytest
+httpx
